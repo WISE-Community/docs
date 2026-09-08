@@ -1,7 +1,7 @@
 ---
-title: Updates required for SpringBoot 3 upgrade
+title: Spring Boot 3 Upgrade
 layout: page
-date: 2026-09-08 10:00 -0700
+date: 2026-09-04 10:00 -0700
 ---
 
 ## Introduction
