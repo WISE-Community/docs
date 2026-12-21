@@ -155,7 +155,7 @@ systemctl restart nginx
 ## Install Java
 
 ```
-sudo apt install openjdk-11-jdk-headless -y
+sudo apt install openjdk-21-jdk-headless -y
 ```
 
 ## Install Tomcat
@@ -233,7 +233,7 @@ Type=forking
 User=tomcat
 Group=tomcat
 
-Environment="JAVA_HOME=/usr/lib/jvm/java-1.11.0-openjdk-amd64"
+Environment="JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64"
 Environment="JAVA_OPTS=-Djava.security.egd=file:///dev/urandom"
 Environment="CATALINA_BASE=/opt/tomcat"
 Environment="CATALINA_HOME=/opt/tomcat"
